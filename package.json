@@ -1,0 +1,20 @@
+{
+  "name": "sitemap-scraper",
+  "version": "0.1.0",
+  "description": "A small scraper that indexes a sitemap and extracts direct child element classes and data attributes.",
+  "main": "src/scraper.js",
+  "scripts": {
+    "start": "node src/scraper.js",
+    "test-sample": "node src/scraper.js --sitemap sample/sitemap.xml --selector '.parent' --out sample/output.csv --limit 10"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fast-xml-parser": "^4.1.4",
+    "minimist": "^1.2.8",
+    "node-fetch": "^2.6.7",
+    "puppeteer-core": "^21.11.0",
+    "dotenv": "^16.1.4"
+  }
+}
